@@ -1144,7 +1144,7 @@ document.body.appendChild(boot);
 let bootTimers = [], booting = null;
 function finishBoot() {
   if (!booting) return;
-  if (!cases[booting.page]) { const b = booting; ensureCase(b.page).then(() => { if (booting === b) finishBoot(); }, () => { booting = null; openCase(b.page); }); return; }
+  if (!ready[booting.page]) { const b = booting; ensureCase(b.page).then(() => { if (booting === b) finishBoot(); }, () => { booting = null; openCase(b.page); }); return; }
   const { card, page } = booting; booting = null;
   bootTimers.forEach(clearTimeout); bootTimers = [];
   const el = document.getElementById('case-' + page);
@@ -1241,7 +1241,7 @@ if (flow && flow.getAnimations && !matchMedia('(prefers-reduced-motion: reduce)'
 /* case study pages: each one lives in projects/<id>.html and is fetched the first time it is needed */
 document.querySelectorAll('[data-shot]').forEach(i => { i.src = SHOTS[i.dataset.shot]; });
 const bgEls = document.querySelectorAll('header, main, footer');
-const cases = {}, loading = {};
+const cases = {}, loading = {}, ready = {};
 let active = null, opener = null, byClick = false;
 const hashId = () => location.hash.slice(1);
 function ensureCase(id) {
@@ -1259,8 +1259,10 @@ function ensureCase(id) {
         drawFlows();
         if (ro) el.querySelectorAll('.sf').forEach(sf => ro.observe(sf));
         setTimeout(drawFlows, 400);
-        return cases[id];
+        const hero = [...el.querySelectorAll('.cs-hero img')].map(i => (i.decode ? i.decode() : Promise.resolve()).catch(() => {}));
+        return Promise.race([Promise.all(hero), new Promise(r => setTimeout(r, 2500))]);
       })
+      .then(() => { ready[id] = true; return cases[id]; })
       .catch(err => { delete loading[id]; throw err; });
   }
   return loading[id];
@@ -1316,6 +1318,7 @@ function hideCase() {
 }
 function openCase(id) {
   try { history.pushState({ c: 1 }, '', '#' + id); byClick = true; } catch (err) { location.hash = id; }
+  if (ready[id]) { showCase(id); return; }
   ensureCase(id).then(() => { if (hashId() === id) showCase(id); }).catch(() => { location.href = 'projects/' + id + '.html'; });
 }
 function closeCase() {
