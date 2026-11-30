@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parent Portal | Ratesh Pagi | UI/UX Designer</title>
+<script>location.replace("../#parent-portal")</script>
+</head>
+<body>
+<div class="case c-blue" id="case-parent-portal" data-case="parent-portal" role="dialog" aria-modal="true" aria-labelledby="pp-title" tabindex="-1">
+  <div class="cbar"><div class="wrap"><button class="back" type="button" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back to work</button><span class="cbar-t">Parent Portal</span></div><div class="cprog"></div></div>
+  <div class="wrap">
+    <section class="cs-hero">
+      <div>
+        <span class="tag cr">Web app</span>
+        <h1 id="pp-title" class="cr" style="--d:.08s">Parent Portal</h1>
+        <p class="sub cr" style="--d:.16s">One place for parents to follow their children's school life.</p>
+        <p class="lead cr" style="--d:.24s">A web portal where parents can check attendance, marks, events, health records, leave and trips, and switch between their children without leaving the page.</p>
+        <dl class="meta cr" style="--d:.32s"><div><dt>Platform</dt><dd>Web app</dd></div><div><dt>My role</dt><dd>UI/UX design and prototyping</dd></div><div><dt>Tool</dt><dd>Figma</dd></div></dl>
+      </div>
+      <div class="bstage">
+        <div class="bh bh1"><div class="bw-wrap" style="--fd:-2s"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / assessment marks</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="marks" alt="Assessment marks by subject with a performance side panel" width="1600" height="941"></div></div></div></div>
+        <div class="bh bh2"><div class="bw-wrap" style="--fd:-5s"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / trips</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="trips" alt="Trips page with image cards for upcoming trips" width="1600" height="941"></div></div></div></div>
+        <div class="bh bh3"><div class="bw-wrap" style="--fd:0s"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / dashboard</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="dash" alt="Parent portal dashboard with summary tiles, circulars, attendance and events" width="1600" height="941"></div></div></div></div>
+      </div>
+    </section>
+
+    <section class="cs-sec">
+      <h2 class="cr">Design decisions</h2>
+      <p class="lead cr" style="--d:.1s">A parent may follow more than one child and visit only now and then, so the portal had to be easy to read, easy to find your way around and easy to trust.</p>
+      <div class="steps cr">
+        <div class="step c-blue cr" style="--d:.1s"><h3>Switch between children</h3><p>Avatars in the top bar let a parent move between children without logging out, and the selected child stays visible on every page.</p></div>
+        <div class="step c-violet cr" style="--d:.25s"><h3>A familiar layout</h3><p>The sidebar groups pages into Overview, Student Services and Academic, so a long list of features stays easy to scan.</p></div>
+        <div class="step c-coral cr" style="--d:.4s"><h3>Colour that means something</h3><p>Green, amber and red mark present, pending and absent or rejected, so status reads before the text does.</p></div>
+        <div class="step c-mint cr" style="--d:.55s"><h3>Readable for everyone</h3><p>Text size controls in the header let each parent set the interface to what is comfortable for them.</p></div>
+      </div>
+    </section>
+
+      <section class="feat web c-blue">
+        <div class="ftxt"><span class="tag cr">Dashboard</span><h2 class="cr" style="--d:.08s">Everything for the day on one page</h2><p class="cr" style="--d:.16s">Summary tiles at the top show days present, profile completion and expired documents. Below them, circulars, a year-attendance chart and a monthly calendar sit side by side, with upcoming events, quick links and the student card underneath.</p><ul class="cr" style="--d:.24s"><li>Important circulars flagged in a banner</li><li>Attendance as a ring chart and a colour-coded calendar</li><li>Quick links to the pages parents use most</li></ul></div>
+        <div class="pw cr pr" style="--r:1.5deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / dashboard</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="dash" alt="Parent portal dashboard with summary tiles, circulars, attendance and events" width="1600" height="941"><span class="hs" style="left:29.2%;top:3.4%;--i:0"><b></b><em>Switch child</em></span><span class="hs" style="left:53.1%;top:54%;--i:1"><b></b><em>Attendance at a glance</em></span><span class="hs" style="left:63.5%;top:84%;--i:2"><b></b><em>Quick links</em></span></div></div></div>
+      </section>
+      <section class="feat web c-coral rev">
+        <div class="ftxt"><span class="tag cr">Academic calendar</span><h2 class="cr" style="--d:.08s">Month, week or day</h2><p class="cr" style="--d:.16s">Tests and revision sessions appear on a calendar that can switch between month, week and day views, with a Today button to jump straight back.</p><ul class="cr" style="--d:.24s"><li>Month, week and day views</li><li>Colour-coded events inside each day</li><li>Arrows and a Today button for moving around</li></ul></div>
+        <div class="pw cr pr" style="--r:-1.5deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / academic calendar</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="cal" alt="Academic calendar in month view" width="1600" height="941"><span class="hs l" style="left:90.3%;top:20.8%;--i:0"><b></b><em>Month, week, day</em></span><span class="hs l" style="left:78.8%;top:65.8%;--i:1"><b></b><em>Colour-coded events</em></span></div></div></div>
+      </section>
+      <section class="feat web c-mint">
+        <div class="ftxt"><span class="tag cr">Assessment marks</span><h2 class="cr" style="--d:.08s">Marks, subject by subject</h2><p class="cr" style="--d:.16s">Each subject opens into a table of exams with the marks obtained, plus a progress bar for overall performance. A side panel shows the total score and a bar for every subject.</p><ul class="cr" style="--d:.24s"><li>Expandable subject sections</li><li>Academic year and term selectors</li><li>Subject performance bars in the side panel</li></ul></div>
+        <div class="pw cr pr" style="--r:1.5deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / assessment marks</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="marks" alt="Assessment marks by subject with a performance side panel" width="1600" height="941"><span class="hs l" style="left:89%;top:11.9%;--i:0"><b></b><em>Year and term</em></span><span class="hs l" style="left:86.5%;top:66.5%;--i:1"><b></b><em>Subject performance</em></span></div></div></div>
+      </section>
+      <section class="feat web c-violet rev">
+        <div class="ftxt"><span class="tag cr">Medical</span><h2 class="cr" style="--d:.08s">Health records at a glance</h2><p class="cr" style="--d:.16s">Tabs separate visits and immunization, card details and health insights. Blood group, teeth, BMI and the immunization card each get their own card, and vaccination campaigns show whether consent has been given.</p><ul class="cr" style="--d:.24s"><li>Height, weight and age on the student card</li><li>Consent status shown on every campaign</li></ul></div>
+        <div class="pw cr pr" style="--r:-1.5deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / medical</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="medical" alt="Medical page with blood group, BMI and campaign details" width="1600" height="941"><span class="hs" style="left:46.8%;top:32.5%;--i:0"><b></b><em>Health cards</em></span><span class="hs" style="left:22%;top:73%;--i:1"><b></b><em>Consent status</em></span></div></div></div>
+      </section>
+      <section class="feat web c-amber">
+        <div class="ftxt"><span class="tag cr">Leave application</span><h2 class="cr" style="--d:.08s">Apply for leave and track it</h2><p class="cr" style="--d:.16s">Tiles summarise how many leaves were applied for, approved and taken. Filter tabs sort requests by status, and each card shows the reason, dates, duration and status. A donut chart breaks leave down by type.</p><ul class="cr" style="--d:.24s"><li>Apply Leave button always within reach</li><li>Pending, approved and rejected status chips</li><li>Leave details by type</li></ul></div>
+        <div class="pw cr pr" style="--r:1.5deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / leave application</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="leave" alt="Leave application page with status filters and leave cards" width="1600" height="941"><span class="hs l" style="left:94.7%;top:11.9%;--i:0"><b></b><em>Apply leave</em></span><span class="hs" style="left:20.2%;top:65.1%;--i:1"><b></b><em>Status chips</em></span></div></div></div>
+      </section>
+      <section class="feat web c-blue rev">
+        <div class="ftxt"><span class="tag cr">Merits and demerits</span><h2 class="cr" style="--d:.08s">Behaviour, recorded clearly</h2><p class="cr" style="--d:.16s">Each entry shows its points, the reason, the date, who reported it and the teacher's note. A donut chart and two small tiles show the subtotal, merit points and demerit points.</p><ul class="cr" style="--d:.24s"><li>Filter by All, Merit or Demerit</li><li>Green for merits, red for demerits</li></ul></div>
+        <div class="pw cr pr" style="--r:-1.5deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / merits and demerits</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="merits" alt="Merits and demerits page with points summary" width="1600" height="941"><span class="hs" style="left:35.3%;top:19%;--i:0"><b></b><em>Merit or demerit</em></span><span class="hs l" style="left:89.1%;top:52.5%;--i:1"><b></b><em>Points summary</em></span></div></div></div>
+      </section>
+      <section class="feat web c-coral">
+        <div class="ftxt"><span class="tag cr">Trips</span><h2 class="cr" style="--d:.08s">Browse and enroll in trips</h2><p class="cr" style="--d:.16s">Trips appear as image cards with dates, a short description and the location. Parents can see whether their child is enrolled or when registration closes, then open the details.</p><ul class="cr" style="--d:.24s"><li>Upcoming trips and My trips tabs</li><li>Filters for all, enrolled and not enrolled</li></ul></div>
+        <div class="pw cr pr" style="--r:1.5deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / trips</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="trips" alt="Trips page with image cards for upcoming trips" width="1600" height="941"><span class="hs l" style="left:82%;top:19.9%;--i:0"><b></b><em>Filters</em></span><span class="hs" style="left:47.6%;top:71.8%;--i:1"><b></b><em>Enroll status</em></span></div></div></div>
+      </section>
+
+    <section class="cs-sec proto">
+      <h2 class="cr">Try the prototype</h2>
+      <p class="lead cr" style="--d:.1s">Click through the interactive Figma prototype below, or open it in a new tab for the full view.</p>
+      <div class="cr" style="--d:.2s">
+        <div class="bw bw-proto"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">Figma prototype</span></div><iframe title="Parent Portal prototype in Figma" data-src="https://embed.figma.com/proto/wVQeXkjdlFLjtIlDqHwCoQ/PPN-Web-and-Mograhub-Copy?node-id=1290-8786&amp;p=f&amp;scaling=scale-down-width&amp;content-scaling=fixed&amp;starting-point-node-id=19935%3A105640&amp;hide-ui=1&amp;embed-host=share" allowfullscreen></iframe></div>
+      </div>
+      <div class="btns cr" style="--d:.3s;margin-top:24px"><a class="btn solid" href="https://www.figma.com/proto/wVQeXkjdlFLjtIlDqHwCoQ/PPN-Web-and-Mograhub-Copy?node-id=1290-8786&amp;p=f&amp;t=fCZtf5cefwWsiAaw-0&amp;scaling=scale-down-width&amp;content-scaling=fixed&amp;starting-point-node-id=19935%3A105640&amp;show-proto-sidebar=1" target="_blank" rel="noopener">Open prototype in Figma</a></div>
+      <p class="note cr" style="--d:.35s">If the embedded view doesn't load, the button opens the prototype in Figma.</p>
+    </section>
+
+    <section class="cs-end">
+      <h2 class="cr">Thanks for looking</h2>
+      <p class="lead cr" style="--d:.1s;margin:0 auto 24px">I'd love to hear what you think, or to talk about a role.</p>
+      <div class="btns cr" style="--d:.2s;justify-content:center"><button class="btn solid" type="button" data-contact>Get in touch</button><button class="btn ghost" type="button" data-close>Back to all work</button></div>
+    </section>
+  </div>
+</div>
+</body>
+</html>

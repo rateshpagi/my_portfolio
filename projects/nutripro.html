@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NutriPro | Ratesh Pagi | UI/UX Designer</title>
+<script>location.replace("../#nutripro")</script>
+</head>
+<body>
+<div class="case c-mint" id="case-nutripro" data-case="nutripro" role="dialog" aria-modal="true" aria-labelledby="cs-title" tabindex="-1">
+  <div class="cbar"><div class="wrap"><button class="back" type="button" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back to work</button><span class="cbar-t">NutriPro</span></div><div class="cprog"></div></div>
+  <div class="wrap">
+    <section class="cs-hero">
+      <div>
+        <span class="tag cr">Mobile app</span>
+        <h1 id="cs-title" class="cr" style="--d:.08s">NutriPro</h1>
+        <p class="sub cr" style="--d:.16s">Track what you eat and see your macros at a glance.</p>
+        <p class="lead cr" style="--d:.24s">A mobile app for logging meals and keeping an eye on calories, carbs, fats and proteins through the day.</p>
+        <dl class="meta cr" style="--d:.32s"><div><dt>Platform</dt><dd>Mobile app</dd></div><div><dt>Focus</dt><dd>Nutrition and macro tracking</dd></div><div><dt>Interface</dt><dd>Dark theme</dd></div></dl>
+      </div>
+      <div class="stage">
+        <div class="hp" style="--r:-5deg;--y:22px;--dl:.3s"><div class="ph" style="--fd:0s"><div class="pscr" style="--ar:440/953"><img loading="lazy" decoding="async" data-shot="home" alt="NutriPro home screen with calories remaining and macro rings" width="738" height="1599"></div></div></div>
+        <div class="hp c" style="--r:0deg;--y:-14px;--dl:.12s"><div class="ph" style="--fd:-2.3s"><div class="pscr" style="--ar:440/953"><img loading="lazy" decoding="async" data-shot="diary" alt="Food diary screen with search and four meal categories" width="738" height="1599"></div></div></div>
+        <div class="hp" style="--r:5deg;--y:22px;--dl:.48s"><div class="ph" style="--fd:-4.6s"><div class="pscr" style="--ar:440/953"><img loading="lazy" decoding="async" data-shot="item" alt="Food item screen with a calorie ring and quantity field" width="738" height="1599"></div></div></div>
+      </div>
+    </section>
+
+    <section class="cs-sec">
+      <h2 class="cr">About the app</h2>
+      <p class="lead cr" style="--d:.1s">NutriPro lets you search for a food, choose how much you ate and add it to breakfast, lunch, dinner or snacks. The home screen turns those entries into a simple picture of the day: calories left, and how far along you are on carbs, fats and proteins.</p>
+      <div class="steps cr">
+        <div class="step c-blue cr" style="--d:.1s"><h3>Search</h3><p>Find a food by name.</p></div>
+        <div class="step c-violet cr" style="--d:.25s"><h3>Choose a quantity</h3><p>Enter how much you ate. It starts at 100 g.</p></div>
+        <div class="step c-coral cr" style="--d:.4s"><h3>Add to a meal</h3><p>Breakfast, lunch, dinner or snacks.</p></div>
+        <div class="step c-mint cr" style="--d:.55s"><h3>See your day</h3><p>Calories and macros update on the home screen.</p></div>
+      </div>
+    </section>
+
+    <section class="cs-sec sflow c-mint">
+      <span class="tag cr">User flow</span>
+      <h2 class="cr" style="--d:.08s">Logging a meal</h2>
+      <p class="uf-meta cr" style="--d:.14s"><span><b>User</b>someone keeping an eye on what they eat</span><span><b>Goal</b>log a meal in a few taps</span></p>
+      <div class="sf-wrap cr" style="--d:.2s"><div class="sf sf-m" style="--fw:138px;grid-template-columns:repeat(4,var(--fw))"><div class="sf-f" id="sf-n1" style="grid-column:1;grid-row:1;--c:0"><span class="sf-start">Log a meal</span><span class="sf-dev sf-ph"><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="diary" alt="" width="738" height="1599"><span class="sf-hs" style="left:8%;top:13%;width:83%;height:5.5%" data-to="n2"></span></span></span><span class="sf-cap"><b class="sf-n">1</b>Search for a food</span></div><div class="sf-f" id="sf-n2" style="grid-column:2;grid-row:1;--c:1"><span class="sf-dev sf-ph"><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="item" alt="" width="738" height="1599"><span class="sf-hs" style="left:4%;top:90%;width:19%;height:9%" data-to="n3"></span></span></span><span class="sf-cap"><b class="sf-n">2</b>Set the quantity, add to Breakfast</span></div><div class="sf-f" id="sf-n3" style="grid-column:3;grid-row:1;--c:2"><span class="sf-dev sf-ph"><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="list" alt="" width="738" height="1599"><span class="sf-hs" style="left:2%;top:5%;width:9%;height:5%" data-to="n4"></span></span></span><span class="sf-cap"><b class="sf-n">3</b>It shows up in Breakfast</span></div><div class="sf-f" id="sf-n4" style="grid-column:4;grid-row:1;--c:3"><span class="sf-dev sf-ph"><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="home" alt="" width="738" height="1599"></span></span><span class="sf-cap"><b class="sf-n">4</b>Home shows what&#x27;s left</span></div><svg class="sf-lines" aria-hidden="true"></svg></div></div>
+      <p class="sf-hint">Scroll sideways to follow the flow</p>
+    </section>
+
+
+      <section class="feat c-blue">
+        <div class="ftxt"><span class="tag cr">Home</span><h2 class="cr" style="--d:.08s">Your day at a glance</h2><p class="cr" style="--d:.16s">Remaining calories sit in one ring, with the daily total and the calories eaten beside it. Carbs, fats and proteins each get their own ring, so progress is easy to read without doing any maths.</p><ul class="cr" style="--d:.24s"><li>One ring for the calories you have left</li><li>Separate rings for carbs, fats and proteins</li><li>Bottom tabs for Home, Food and Profile</li></ul></div>
+        <div class="pw cr pr" style="--r:2deg"><div class="ph"><div class="pscr" style="--ar:440/953"><img loading="lazy" decoding="async" data-shot="home" alt="NutriPro home screen with calories remaining and macro rings" width="738" height="1599"></div></div></div>
+      </section>
+      <section class="feat c-coral rev">
+        <div class="ftxt"><span class="tag cr">Food diary</span><h2 class="cr" style="--d:.08s">Pick a meal, or search</h2><p class="cr" style="--d:.16s">The Food tab opens with a search bar and four large cards for breakfast, lunch, dinner and snacks. The photos make each meal quick to recognise at a glance.</p><ul class="cr" style="--d:.24s"><li>Search for a food from the top of the screen</li><li>Four meal categories in one scroll</li></ul></div>
+        <div class="pw cr pr" style="--r:-2deg"><div class="ph"><div class="pscr" style="--ar:440/953"><img loading="lazy" decoding="async" data-shot="diary" alt="Food diary screen with search and four meal categories" width="738" height="1599"></div></div></div>
+      </section>
+      <section class="feat c-mint">
+        <div class="ftxt"><span class="tag cr">Meals</span><h2 class="cr" style="--d:.08s">See what you've logged</h2><p class="cr" style="--d:.16s">Each meal lists its foods with calories, quantity and the carbs, fats and proteins, using the same green, yellow and red as the rest of the app so a colour always means the same thing.</p><ul class="cr" style="--d:.24s"><li>Calories and quantity on every item</li><li>Carbs in green, fats in yellow, proteins in red</li></ul></div>
+        <div class="pw cr pr" style="--r:2deg"><div class="ph"><div class="pscr" style="--ar:440/953"><img loading="lazy" decoding="async" data-shot="list" alt="Breakfast screen listing logged foods with their macros" width="738" height="1599"></div></div></div>
+      </section>
+      <section class="feat c-violet rev">
+        <div class="ftxt"><span class="tag cr">Food item</span><h2 class="cr" style="--d:.08s">Everything about one food</h2><p class="cr" style="--d:.16s">A single ring splits the calories into carbs, fats and proteins. Quantity starts at 100 g and can be changed, and further down there are details like fibre, sodium, sugar, iron and zinc. A sheet at the bottom adds the food to a meal.</p><ul class="cr" style="--d:.24s"><li>Quantity starts at 100 g and can be edited</li><li>Nutrient details below the ring</li><li>Add to breakfast, lunch, dinner or snacks from one sheet</li></ul></div>
+        <div class="pw cr pr" style="--r:-2deg"><div class="ph"><div class="pscr" style="--ar:440/953"><img loading="lazy" decoding="async" data-shot="item" alt="Food item screen with a calorie ring and quantity field" width="738" height="1599"></div></div></div>
+      </section>
+      <section class="feat c-amber">
+        <div class="ftxt"><span class="tag cr">Suggestions</span><h2 class="cr" style="--d:.08s">Meal suggestions</h2><p class="cr" style="--d:.16s">Suggested meals bundle food items with their calories and macros, so a ready-made option is easy to compare. This part is still in progress and isn't connected yet.</p><ul class="cr" style="--d:.24s"><li>Each suggestion shows calories, carbs, fats and proteins</li><li>The food items in the meal are listed beneath</li></ul></div>
+        <div class="pw cr pr" style="--r:2deg"><div class="ph"><div class="pscr" style="--ar:354/703"><img loading="lazy" decoding="async" data-shot="suggest" alt="Breakfast screen with suggested meals" width="354" height="703"></div></div></div>
+      </section>
+      <section class="feat c-blue rev">
+        <div class="ftxt"><span class="tag cr">Profile</span><h2 class="cr" style="--d:.08s">Your details in one place</h2><p class="cr" style="--d:.16s">The profile keeps your diet type, weight, height, exercise preference and any health conditions together on one screen, in the same card style as the rest of the app.</p><ul class="cr" style="--d:.24s"><li>Diet type shown as a quick label</li><li>Details grouped into simple cards</li></ul></div>
+        <div class="pw cr pr" style="--r:-2deg"><div class="ph"><div class="pscr" style="--ar:440/953"><img loading="lazy" decoding="async" data-shot="profile" alt="Profile screen with personal details" width="738" height="1599"></div></div></div>
+      </section>
+
+    <section class="cs-end">
+      <h2 class="cr">Thanks for looking</h2>
+      <p class="lead cr" style="--d:.1s;margin:0 auto 24px">I'd love to hear what you think, or to talk about a role.</p>
+      <div class="btns cr" style="--d:.2s;justify-content:center"><button class="btn solid" type="button" data-contact>Get in touch</button><button class="btn ghost" type="button" data-close>Back to all work</button></div>
+    </section>
+  </div>
+</div>
+</body>
+</html>

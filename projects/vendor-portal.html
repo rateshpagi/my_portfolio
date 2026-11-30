@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vendor Portal | Ratesh Pagi | UI/UX Designer</title>
+<script>location.replace("../#vendor-portal")</script>
+</head>
+<body>
+<div class="case c-amber" id="case-vendor-portal" data-case="vendor-portal" role="dialog" aria-modal="true" aria-labelledby="vp-title" tabindex="-1">
+  <div class="cbar"><div class="wrap"><button class="back" type="button" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back to work</button><span class="cbar-t">Vendor Portal</span></div><div class="cprog"></div></div>
+  <div class="wrap">
+    <section class="cs-hero">
+      <div>
+        <span class="tag cr">Web app</span>
+        <h1 id="vp-title" class="cr" style="--d:.08s">Vendor Portal</h1>
+        <p class="sub cr" style="--d:.16s">One place for vendors to quote, supply and get paid.</p>
+        <p class="lead cr" style="--d:.24s">A web portal where vendors respond to quotation requests, track item supply and payments, keep company documents up to date and message the buyer.</p>
+        <dl class="meta cr" style="--d:.32s"><div><dt>Platform</dt><dd>Web app</dd></div><div><dt>My role</dt><dd>UI/UX design</dd></div></dl>
+      </div>
+      <div class="bstage">
+        <div class="bh bh1"><div class="bw-wrap" style="--fd:-2s"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / quotation request</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="vquote" alt="Quotation request table with status chips" width="1600" height="941"></div></div></div></div>
+        <div class="bh bh2"><div class="bw-wrap" style="--fd:-5s"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / item supply</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="vsupply" alt="Item supply table with progress bars" width="1600" height="941"></div></div></div></div>
+        <div class="bh bh3"><div class="bw-wrap" style="--fd:0s"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / dashboard</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="vdash" alt="Vendor dashboard with summary tiles, requests and document health" width="1600" height="941"></div></div></div></div>
+      </div>
+    </section>
+
+    <section class="cs-sec">
+      <h2 class="cr">Design decisions</h2>
+      <p class="lead cr" style="--d:.1s">Vendors juggle requests, deliveries and payments, so the portal had to show where things stand before asking them to read a single row.</p>
+      <div class="steps cr">
+        <div class="step c-violet cr" style="--d:.1s"><h3>Status you can read at a glance</h3><p>Coloured chips mark requests as available, pending, secured or rejected, and the same idea carries through supply and payment.</p></div>
+        <div class="step c-blue cr" style="--d:.25s"><h3>Summary before detail</h3><p>Count tiles sit above every list, and the selected tile is highlighted, so vendors see the picture first.</p></div>
+        <div class="step c-mint cr" style="--d:.4s"><h3>Progress you can see</h3><p>Items supplied appear as a bar next to the count, so a part-delivered order is clear without doing the maths.</p></div>
+        <div class="step c-coral cr" style="--d:.55s"><h3>Setup in small steps</h3><p>Company details are collected in four steps with a progress ring, so a long form never feels long.</p></div>
+      </div>
+    </section>
+
+    <section class="cs-sec sflow c-amber">
+      <span class="tag cr">User flow</span>
+      <h2 class="cr" style="--d:.08s">From sign-up to supply</h2>
+      <p class="uf-meta cr" style="--d:.14s"><span><b>User</b>a vendor supplying the school</span><span><b>Goal</b>get set up, win a quotation and deliver it</span></p>
+      <div class="sf-wrap cr" style="--d:.2s"><div class="sf sf-w" style="--fw:170px;grid-template-columns:repeat(5,var(--fw))"><div class="sf-f" id="sf-v1" style="grid-column:1;grid-row:1;--c:0"><span class="sf-start">Onboard and supply</span><span class="sf-dev sf-wn"><i></i><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="vob1" alt="" width="1600" height="941"><span class="sf-hs" style="left:70%;top:15%;width:8%;height:8%" data-to="v2"></span></span></span><span class="sf-cap"><b class="sf-n">1</b>Sign up, step 1 of 4</span></div><div class="sf-f" id="sf-v2" style="grid-column:2;grid-row:1;--c:1"><span class="sf-dev sf-wn"><i></i><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="vob4" alt="" width="1600" height="941"><span class="sf-hs" style="left:79%;top:68.5%;width:7%;height:4%" data-to="v3"></span></span></span><span class="sf-cap"><b class="sf-n">2</b>Upload documents, step 4</span></div><div class="sf-f" id="sf-v3" style="grid-column:3;grid-row:1;--c:2"><span class="sf-dev sf-wn"><i></i><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="vdash" alt="" width="1600" height="941"><span class="sf-hs" style="left:18%;top:13%;width:11%;height:12%" data-to="v4"></span></span></span><span class="sf-cap"><b class="sf-n">3</b>See where things stand</span></div><div class="sf-f" id="sf-v4" style="grid-column:4;grid-row:1;--c:3"><span class="sf-dev sf-wn"><i></i><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="vquote" alt="" width="1600" height="941"><span class="sf-hs" style="left:75%;top:81.5%;width:8%;height:4%" data-to="v5"></span></span></span><span class="sf-cap"><b class="sf-n">4</b>Respond to requests</span></div><div class="sf-f" id="sf-v5" style="grid-column:5;grid-row:1;--c:4"><span class="sf-dev sf-wn"><i></i><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="vsupply" alt="" width="1600" height="941"></span></span><span class="sf-cap"><b class="sf-n">5</b>Track supply and payment</span></div><svg class="sf-lines" aria-hidden="true"></svg></div></div>
+      <p class="sf-hint">Scroll sideways to follow the flow</p>
+    </section>
+
+
+      <section class="feat web c-blue">
+        <div class="ftxt"><span class="tag cr">Dashboard</span><h2 class="cr" style="--d:.08s">A vendor's day on one page</h2><p class="cr" style="--d:.16s">Coloured tiles count available and secured requests, pending supply and pending payments. Open requests and supply progress sit side by side, next to a panel that flags documents that are expired or close to expiry.</p><ul class="cr" style="--d:.24s"><li>Pending payments with the total due</li><li>Supply progress bars for every order</li><li>Expired and near-expiry documents flagged</li></ul></div>
+        <div class="pw cr pr" style="--r:1.5deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / dashboard</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="vdash" alt="Vendor dashboard with summary tiles, requests and document health" width="1600" height="941"><span class="hs l" style="left:88.8%;top:17.5%;--i:0"><b></b><em>Pending payments</em></span><span class="hs l" style="left:71.8%;top:46.7%;--i:1"><b></b><em>Supply progress</em></span><span class="hs l" style="left:80%;top:45.8%;--i:2"><b></b><em>Document health</em></span></div></div></div>
+      </section>
+      <section class="feat web c-violet rev">
+        <div class="ftxt"><span class="tag cr">Quotation request</span><h2 class="cr" style="--d:.08s">Every request, sorted by status</h2><p class="cr" style="--d:.16s">Tiles split requests into all, available, pending, secured and rejected. The table below shows dates, quantity, amounts and a colour-coded status, with a view button on each row.</p><ul class="cr" style="--d:.24s"><li>Search across requests</li><li>Status chips in four colours</li><li>Agreement date shown for each quotation</li></ul></div>
+        <div class="pw cr pr" style="--r:-1.5deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / quotation request</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="vquote" alt="Quotation request table with status tiles and chips" width="1600" height="941"><span class="hs" style="left:56.4%;top:20%;--i:0"><b></b><em>Status counts</em></span><span class="hs l" style="left:78.2%;top:54.9%;--i:1"><b></b><em>Colour-coded status</em></span></div></div></div>
+      </section>
+      <section class="feat web c-mint">
+        <div class="ftxt"><span class="tag cr">Item supply</span><h2 class="cr" style="--d:.08s">Supply progress, row by row</h2><p class="cr" style="--d:.16s">Each order shows items supplied against items required as a progress bar, beside its total, quotation amount and status. Icon buttons on every row keep the actions close.</p><ul class="cr" style="--d:.24s"><li>Tiles for pending supply and payments</li><li>A progress bar beside every count</li><li>Actions that no longer apply are dimmed</li></ul></div>
+        <div class="pw cr pr" style="--r:1.5deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / item supply</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="vsupply" alt="Item supply table with progress bars and action buttons" width="1600" height="941"><span class="hs" style="left:45.2%;top:44%;--i:0"><b></b><em>Supply progress</em></span><span class="hs l" style="left:92%;top:44%;--i:1"><b></b><em>Row actions</em></span></div></div></div>
+      </section>
+      <section class="feat web c-coral rev">
+        <div class="ftxt"><span class="tag cr">Communication</span><h2 class="cr" style="--d:.08s">Conversations with the buyer</h2><p class="cr" style="--d:.16s">Threads sit in a list on the left, with the full conversation and its attachments on the right. A New button starts a message, and search and sort keep a long list easy to manage.</p><ul class="cr" style="--d:.24s"><li>Search and sort the thread list</li><li>Attachments shown with their file size</li></ul></div>
+        <div class="pw cr pr" style="--r:-1.5deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">portal / communication</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="vcomm" alt="Communication page with message threads and an attachment" width="1600" height="1000"><span class="hs" style="left:31.3%;top:24.8%;--i:0"><b></b><em>Thread list</em></span><span class="hs" style="left:55.6%;top:60.3%;--i:1"><b></b><em>Attachment</em></span><span class="hs l" style="left:95.3%;top:10.4%;--i:2"><b></b><em>New message</em></span></div></div></div>
+      </section>
+    <section class="cs-sec gsec c-amber">
+      <span class="tag cr">Company profile</span>
+      <h2 class="cr" style="--d:.08s">Company details, documents and team</h2>
+      <p class="lead cr" style="--d:.16s">Three tabs keep the company's information, compliance documents and sub-users in one place.</p>
+      <div class="gal" data-gal="company profile" data-pre="vendor portal">
+        <div class="pw cr pr gmain" style="--r:1deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">vendor portal / company profile / company info</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="vinfo" alt="" width="1600" height="941"></div></div></div>
+        <p class="gcap cr"><b>Company info</b>Contact, tax and bank details side by side.</p>
+        <div class="gthumbs g3 cr"><button class="gt on" type="button" data-k="vinfo" data-t="Company info" data-d="Contact, tax and bank details side by side." aria-label="Company info"><img loading="lazy" decoding="async" data-shot="vinfo" alt="" width="1600" height="941"><span>Company info</span></button><button class="gt" type="button" data-k="vdocs" data-t="Documents" data-d="Counts for valid, expiring, expired and pending documents, with a card for each." aria-label="Documents"><img loading="lazy" decoding="async" data-shot="vdocs" alt="" width="1600" height="941"><span>Documents</span></button><button class="gt" type="button" data-k="vteam" data-t="Team members" data-d="Sub-users with their role and status, and a Send Invite button." aria-label="Team members"><img loading="lazy" decoding="async" data-shot="vteam" alt="" width="1600" height="941"><span>Team members</span></button></div>
+      </div>
+    </section>
+    <section class="cs-sec gsec c-blue">
+      <span class="tag cr">Onboarding</span>
+      <h2 class="cr" style="--d:.08s">Set up in four steps</h2>
+      <p class="lead cr" style="--d:.16s">New vendors add their details one step at a time, and a progress ring fills as they go.</p>
+      <div class="gal" data-gal="onboarding" data-pre="vendor portal">
+        <div class="pw cr pr gmain" style="--r:1deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">vendor portal / onboarding / basic information</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="vob1" alt="" width="1600" height="941"></div></div></div>
+        <p class="gcap cr"><b>Basic information</b>Vendor image, names, country of registration and contact details.</p>
+        <div class="gthumbs g4 cr"><button class="gt on" type="button" data-k="vob1" data-t="Basic information" data-d="Vendor image, names, country of registration and contact details." aria-label="Basic information"><img loading="lazy" decoding="async" data-shot="vob1" alt="" width="1600" height="941"><span>Basic information</span></button><button class="gt" type="button" data-k="vob2" data-t="Tax information" data-d="Tax and business registration numbers, with a classification." aria-label="Tax information"><img loading="lazy" decoding="async" data-shot="vob2" alt="" width="1600" height="941"><span>Tax information</span></button><button class="gt" type="button" data-k="vob3" data-t="Bank information" data-d="Bank account, SWIFT or IFSC code, currency and payment terms." aria-label="Bank information"><img loading="lazy" decoding="async" data-shot="vob3" alt="" width="1600" height="941"><span>Bank information</span></button><button class="gt" type="button" data-k="vob4" data-t="Compliance documents" data-d="Required documents, each marked as uploaded or pending." aria-label="Compliance documents"><img loading="lazy" decoding="async" data-shot="vob4" alt="" width="1600" height="941"><span>Compliance documents</span></button></div>
+      </div>
+    </section>
+
+    <section class="cs-end">
+      <h2 class="cr">Thanks for looking</h2>
+      <p class="lead cr" style="--d:.1s;margin:0 auto 24px">I'd love to hear what you think, or to talk about a role.</p>
+      <div class="btns cr" style="--d:.2s;justify-content:center"><button class="btn solid" type="button" data-contact>Get in touch</button><button class="btn ghost" type="button" data-close>Back to all work</button></div>
+    </section>
+  </div>
+</div>
+</body>
+</html>

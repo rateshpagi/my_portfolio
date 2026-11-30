@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Queue Management System | Ratesh Pagi | UI/UX Designer</title>
+<script>location.replace("../#queue-management-system")</script>
+</head>
+<body>
+<div class="case c-violet" id="case-queue-management-system" data-case="queue-management-system" role="dialog" aria-modal="true" aria-labelledby="qm-title" tabindex="-1">
+  <div class="cbar"><div class="wrap"><button class="back" type="button" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back to work</button><span class="cbar-t">Queue Management System</span></div><div class="cprog"></div></div>
+  <div class="wrap">
+    <section class="cs-hero">
+      <div>
+        <span class="tag cr">Web app</span>
+        <h1 id="qm-title" class="cr" style="--d:.08s">Queue Management System</h1>
+        <p class="sub cr" style="--d:.16s">Keeping every queue moving, from the desk to the display.</p>
+        <p class="lead cr" style="--d:.24s">A web app where staff create tokens, call the next person, show the queue on a public display and see how busy each day gets.</p>
+        <dl class="meta cr" style="--d:.32s"><div><dt>Platform</dt><dd>Web app</dd></div><div><dt>My role</dt><dd>UI/UX design</dd></div></dl>
+      </div>
+      <div class="bstage">
+        <div class="bh bh1"><div class="bw-wrap" style="--fd:-2s"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">queue / analytics</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="qheat" alt="Peak hours heatmap with colour-coded tiles" width="1600" height="1000"></div></div></div></div>
+        <div class="bh bh2"><div class="bw-wrap" style="--fd:-5s"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">queue / public display</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="qpublic" alt="Public display showing the current token and the next in queue" width="1600" height="877"></div></div></div></div>
+        <div class="bh bh3"><div class="bw-wrap" style="--fd:0s"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">queue / dashboard</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="qdash" alt="Queue dashboard with summary tiles, service filters and the live queue" width="1600" height="1000"></div></div></div></div>
+      </div>
+    </section>
+
+    <section class="cs-sec">
+      <h2 class="cr">Design decisions</h2>
+      <p class="lead cr" style="--d:.1s">Staff work through a queue under time pressure and the people waiting are watching a screen, so every view had to be quick to read and quick to act on.</p>
+      <div class="steps cr">
+        <div class="step c-violet cr" style="--d:.1s"><h3>Two ways in</h3><p>A token can be made for someone already in the system or for a guest, and both paths use the same short steps.</p></div>
+        <div class="step c-blue cr" style="--d:.25s"><h3>Colour that follows the service</h3><p>Each service keeps its own colour from token creation to the live queue, so staff can tell queues apart quickly.</p></div>
+        <div class="step c-coral cr" style="--d:.4s"><h3>Readable from across the room</h3><p>The public display gives the current token and its counter a huge, high-contrast block, with the next four underneath.</p></div>
+        <div class="step c-mint cr" style="--d:.55s"><h3>Context beside the token</h3><p>Small tags such as Birthday, Fever and Special sit next to a token, so staff see the context before they call.</p></div>
+      </div>
+    </section>
+
+    <section class="cs-sec sflow c-violet">
+      <span class="tag cr">User flow</span>
+      <h2 class="cr" style="--d:.08s">Getting someone through the queue</h2>
+      <p class="uf-meta cr" style="--d:.14s"><span><b>User</b>front-desk staff</span><span><b>Goal</b>create a token quickly and serve people in order</span></p>
+      <div class="sf-wrap cr" style="--d:.2s"><div class="sf sf-w" style="--fw:130px;grid-template-columns:repeat(6,var(--fw))"><div class="sf-f" id="sf-q1" style="grid-column:1;grid-row:1;--c:0"><span class="sf-start">Create a token</span><span class="sf-dev sf-wn"><i></i><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="qserv" alt="" width="1600" height="1000"><span class="sf-hs" style="left:40%;top:57.5%;width:35%;height:5.5%" data-to="q2"></span></span></span><span class="sf-cap"><b class="sf-n">1</b>Pick a service</span></div><div class="sf-f" id="sf-q2" style="grid-column:2;grid-row:1;--c:1"><span class="sf-dev sf-wn"><i></i><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="qtype" alt="" width="1600" height="1000"><span class="sf-hs" style="left:40%;top:18.5%;width:35%;height:5%" data-to="q3"></span><span class="sf-hs" style="left:40%;top:26%;width:35%;height:4.5%" data-to="q3b"></span></span></span><span class="sf-cap"><b class="sf-n">2</b>Existing user or guest?</span></div><div class="sf-f" id="sf-q3" style="grid-column:3;grid-row:1;--c:2"><span class="sf-dev sf-wn"><i></i><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="qpick" alt="" width="1600" height="1000"><span class="sf-hs" style="left:22%;top:34%;width:68%;height:4%" data-to="q4"></span></span></span><span class="sf-cap"><b class="sf-n">3</b>Find the person</span></div><div class="sf-f alt" id="sf-q3b" style="grid-column:3;grid-row:2;--c:2"><span class="sf-dev sf-wn"><i></i><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="qguest" alt="" width="1600" height="1000"><span class="sf-hs" style="left:81%;top:50.5%;width:6%;height:4%" data-to="q4"></span></span></span><span class="sf-cap"><b class="sf-n">or</b>Or add a guest</span></div><div class="sf-f" id="sf-q4" style="grid-column:4;grid-row:1;--c:3"><span class="sf-dev sf-wn"><i></i><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="qdone" alt="" width="1600" height="1000"><span class="sf-hs" style="left:44%;top:53.5%;width:13%;height:4.5%" data-to="q5"></span></span></span><span class="sf-cap"><b class="sf-n">4</b>Token created</span></div><div class="sf-f" id="sf-q5" style="grid-column:5;grid-row:1;--c:4"><span class="sf-dev sf-wn"><i></i><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="qdash" alt="" width="1600" height="1000"><span class="sf-hs" style="left:91%;top:45.5%;width:7%;height:4%" data-to="q6"></span></span></span><span class="sf-cap"><b class="sf-n">5</b>Call next</span></div><div class="sf-f" id="sf-q6" style="grid-column:6;grid-row:1;--c:5"><span class="sf-dev sf-wn"><i></i><span class="sf-scr"><img loading="lazy" decoding="async" data-shot="qpublic" alt="" width="1600" height="877"></span></span><span class="sf-cap"><b class="sf-n">6</b>Shown on the display</span></div><svg class="sf-lines" aria-hidden="true"></svg></div></div>
+      <p class="sf-hint">Scroll sideways to follow the flow</p>
+    </section>
+
+
+      <section class="feat web c-blue">
+        <div class="ftxt"><span class="tag cr">Dashboard</span><h2 class="cr" style="--d:.08s">The whole queue on one screen</h2><p class="cr" style="--d:.16s">Tiles count active queues, people waiting, tokens served today and the average wait. Service chips filter the list, and every row shows who is waiting, for which service, for how long and what is happening now.</p><ul class="cr" style="--d:.24s"><li>A chip for each service with its live count</li><li>Ongoing, waiting and counter status on each row</li><li>Call Next and End right where the work happens</li></ul></div>
+        <div class="pw cr pr" style="--r:1.5deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">queue / dashboard</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="qdash" alt="Queue dashboard with summary tiles, service filters and the live queue" width="1600" height="1000"><span class="hs l" style="left:71.9%;top:34.4%;--i:0"><b></b><em>Queues by service</em></span><span class="hs" style="left:29.5%;top:57.5%;--i:1"><b></b><em>Context tags</em></span><span class="hs l" style="left:93.7%;top:47.1%;--i:2"><b></b><em>Call next</em></span></div></div></div>
+      </section>
+        <section class="cs-sec gsec c-violet">
+      <span class="tag cr">Create a token</span>
+      <h2 class="cr" style="--d:.08s">Two ways to create a token</h2>
+      <p class="lead cr" style="--d:.16s">Staff pick a service and a user type first. For someone already in the system they find the person in a searchable list and confirm; for a guest they add a few details.</p>
+      <div class="gal" data-gal="existing user" data-pre="queue system">
+        <div class="gseg cr" role="group" aria-label="Type of user"><button class="on" type="button" data-path="existing user" aria-pressed="true">Existing user</button><button type="button" data-path="new guest" aria-pressed="false">New guest</button></div>
+        <div class="pw cr pr gmain" style="--r:1deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">queue system / existing user / choose service</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="qserv" alt="" width="1600" height="1000"></div></div></div>
+        <p class="gcap cr"><b>Choose service</b>Every service has its own icon and colour.</p>
+        <div class="gthumbs g6 cr"><button class="gt on" type="button" data-k="qserv" data-t="Choose service" data-d="Every service has its own icon and colour." aria-label="Choose service"><img loading="lazy" decoding="async" data-shot="qserv" alt="" width="1600" height="1000"><span>Choose service</span></button><button class="gt" type="button" data-k="qtype" data-t="Choose user type" data-d="Existing user or Guest decides what comes next." aria-label="Choose user type"><img loading="lazy" decoding="async" data-shot="qtype" alt="" width="1600" height="1000"><span>Choose user type</span></button><button class="gt" type="button" data-k="qsel" data-t="Select user" data-d="The token screen asks for a person, with the service and token number already shown." data-p="existing user" aria-label="Select user"><img loading="lazy" decoding="async" data-shot="qsel" alt="" width="1600" height="1000"><span>Select user</span></button><button class="gt" type="button" data-k="qpick" data-t="Pick a person" data-d="Student, Parent and Staff tabs, a search box and a table to choose from." data-p="existing user" aria-label="Pick a person"><img loading="lazy" decoding="async" data-shot="qpick" alt="" width="1600" height="1000"><span>Pick a person</span></button><button class="gt" type="button" data-k="qconf" data-t="Confirm details" data-d="The chosen person's details appear on the token screen, with a button to clear and change them." data-p="existing user" aria-label="Confirm details"><img loading="lazy" decoding="async" data-shot="qconf" alt="" width="1600" height="1000"><span>Confirm details</span></button><button class="gt" type="button" data-k="qguest" data-t="Guest details" data-d="Just a name, an email and a contact number." data-p="new guest" hidden aria-label="Guest details"><img loading="lazy" decoding="async" data-shot="qguest" alt="" width="1600" height="1000"><span>Guest details</span></button><button class="gt" type="button" data-k="qdone" data-t="Token created" data-d="A success screen with the token number, date and time, Print token and the upcoming queue with the waiting time." aria-label="Token created"><img loading="lazy" decoding="async" data-shot="qdone" alt="" width="1600" height="1000"><span>Token created</span></button></div>
+      </div>
+    </section>
+      <section class="feat web c-coral rev">
+        <div class="ftxt"><span class="tag cr">Person details</span><h2 class="cr" style="--d:.08s">Context without leaving the queue</h2><p class="cr" style="--d:.16s">A details panel shows the person's profile next to their parent and sibling information, so staff know who they are serving without searching elsewhere.</p><ul class="cr" style="--d:.24s"><li>Profile with ID, grade and contact</li><li>Parent and sibling cards with photos</li></ul></div>
+        <div class="pw cr pr" style="--r:-1.5deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">queue / person details</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="qdetail" alt="Details panel with a profile, parent info and sibling info" width="1600" height="1000"><span class="hs" style="left:41.8%;top:26.7%;--i:0"><b></b><em>Parent info</em></span><span class="hs" style="left:43.8%;top:47.6%;--i:1"><b></b><em>Sibling info</em></span></div></div></div>
+      </section>
+      <section class="feat web c-mint">
+        <div class="ftxt"><span class="tag cr">Public display</span><h2 class="cr" style="--d:.08s">A screen the whole room can read</h2><p class="cr" style="--d:.16s">The token being served fills the screen with the counter to go to, and the next four tokens wait underneath, with the date and time in the corner.</p><ul class="cr" style="--d:.24s"><li>Large, high-contrast token number</li><li>Next in queue always visible</li></ul></div>
+        <div class="pw cr pr" style="--r:1.5deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">queue / public display</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="qpublic" alt="Public display showing the current token and the next in queue" width="1600" height="877"><span class="hs l" style="left:64.4%;top:23.9%;--i:0"><b></b><em>Now serving</em></span><span class="hs" style="left:13.4%;top:71.0%;--i:1"><b></b><em>Next in queue</em></span></div></div></div>
+      </section>
+    <section class="cs-sec gsec c-blue">
+      <span class="tag cr">Analytics</span>
+      <h2 class="cr" style="--d:.08s">See how the day flows</h2>
+      <p class="lead cr" style="--d:.16s">Three views turn the day's tokens into something staff can plan around.</p>
+      <div class="gal" data-gal="analytics" data-pre="queue system">
+        <div class="pw cr pr gmain" style="--r:1deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">queue system / analytics / customer flow trends</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="qflow" alt="" width="1600" height="1000"></div></div></div>
+        <p class="gcap cr"><b>Customer flow trends</b>Customer flow and wait time through the day, with a date picker.</p>
+        <div class="gthumbs g3 cr"><button class="gt on" type="button" data-k="qflow" data-t="Customer flow trends" data-d="Customer flow and wait time through the day, with a date picker." aria-label="Customer flow trends"><img loading="lazy" decoding="async" data-shot="qflow" alt="" width="1600" height="1000"><span>Customer flow trends</span></button><button class="gt" type="button" data-k="qheat" data-t="Peak hours heatmap" data-d="Each hour of each weekday as a coloured tile, from low to peak, with unused days in grey." aria-label="Peak hours heatmap"><img loading="lazy" decoding="async" data-shot="qheat" alt="" width="1600" height="1000"><span>Peak hours heatmap</span></button><button class="gt" type="button" data-k="qdemand" data-t="Service demand" data-d="Bars compare how many people each service has served." aria-label="Service demand"><img loading="lazy" decoding="async" data-shot="qdemand" alt="" width="1600" height="1000"><span>Service demand</span></button></div>
+      </div>
+    </section>
+    <section class="cs-sec gsec c-amber">
+      <span class="tag cr">Set up</span>
+      <h2 class="cr" style="--d:.08s">Services and counters, managed by admins</h2>
+      <p class="lead cr" style="--d:.16s">Admins add the services people queue for and the counters that serve them, and assign services to counters.</p>
+      <div class="gal" data-gal="setup" data-pre="queue system">
+        <div class="pw cr pr gmain" style="--r:1deg"><div class="bw"><div class="bw-bar"><i style="background:#FF6058"></i><i style="background:#FFC130"></i><i style="background:#27C93F"></i><span class="bw-url">queue system / setup / services</span></div><div class="bw-body"><img loading="lazy" decoding="async" data-shot="qsvc" alt="" width="1600" height="1000"></div></div></div>
+        <p class="gcap cr"><b>Services</b>Services with colour, sequence prefix and series, logo and status.</p>
+        <div class="gthumbs g4 cr"><button class="gt on" type="button" data-k="qsvc" data-t="Services" data-d="Services with colour, sequence prefix and series, logo and status." aria-label="Services"><img loading="lazy" decoding="async" data-shot="qsvc" alt="" width="1600" height="1000"><span>Services</span></button><button class="gt" type="button" data-k="qctr" data-t="Counters" data-d="Each counter with its services, employee, location and status." aria-label="Counters"><img loading="lazy" decoding="async" data-shot="qctr" alt="" width="1600" height="1000"><span>Counters</span></button><button class="gt" type="button" data-k="qsvcf" data-t="Service details" data-d="Logo, title, priority, colour, sequence and status in one form." aria-label="Service details"><img loading="lazy" decoding="async" data-shot="qsvcf" alt="" width="1600" height="1000"><span>Service details</span></button><button class="gt" type="button" data-k="qctrf" data-t="Counter details" data-d="Name, location and employee, with services assigned as tappable chips." aria-label="Counter details"><img loading="lazy" decoding="async" data-shot="qctrf" alt="" width="1600" height="1000"><span>Counter details</span></button></div>
+      </div>
+    </section>
+
+    <section class="cs-end">
+      <h2 class="cr">Thanks for looking</h2>
+      <p class="lead cr" style="--d:.1s;margin:0 auto 24px">I'd love to hear what you think, or to talk about a role.</p>
+      <div class="btns cr" style="--d:.2s;justify-content:center"><button class="btn solid" type="button" data-contact>Get in touch</button><button class="btn ghost" type="button" data-close>Back to all work</button></div>
+    </section>
+  </div>
+</div>
+</body>
+</html>
