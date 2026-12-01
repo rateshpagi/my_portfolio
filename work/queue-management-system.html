@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Queue Management System · Ratesh Pagi</title>
+<meta name="description" content="Queue Management System: Create tokens, call the next person and show the queue on a screen the whole room can read. A UI/UX case study by Ratesh Pagi.">
+<meta property="og:title" content="Queue Management System · Ratesh Pagi">
+<meta property="og:description" content="Queue Management System: Create tokens, call the next person and show the queue on a screen the whole room can read. A UI/UX case study by Ratesh Pagi.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1d1f'/%3E%3Ctext x='32' y='43' font-family='-apple-system,Helvetica,Arial' font-size='30' font-weight='600' fill='%23fff' text-anchor='middle'%3ERP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="gnav case">
+  <div class="wrap">
+    <div class="navl"><a class="brand" href="../index.html">Ratesh Pagi</a><a class="navback" href="../index.html#work"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg><span>All work</span></a></div>
+    <nav aria-label="Main"><ul>
+      <li><a href="../index.html#work">Work</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main id="main" class="ac-violet">
+  <section class="chero">
+    <div class="wrap">
+      <span class="eyebrow">Web app</span>
+      <h1 class="display">Queue Management System</h1>
+      <p class="tagline">Keeping every queue moving, from the desk to the display.</p>
+      <p class="lead">A web app where staff create tokens, call the next person, show the queue on a public display and see how busy each day gets.</p>
+      <dl class="meta"><div><dt>Platform</dt><dd>Web app</dd></div><div><dt>My role</dt><dd>UI/UX design</dd></div></dl>
+    </div>
+    <div class="wide"><div class="stage web"><div class="screen s s1"><img src="../assets/img/qheat.webp" width="1600" height="1000" alt="Peak hours heatmap with colour-coded tiles" fetchpriority="high" decoding="async"></div><div class="screen s s2"><img src="../assets/img/qpublic.webp" width="1600" height="877" alt="Public display showing the current token and the next in queue" fetchpriority="high" decoding="async"></div><div class="screen m"><button class="zoom" type="button" data-cap="Queue dashboard with summary tiles, service filters and the live queue" aria-label="Enlarge: Queue dashboard with summary tiles, service filters and the live queue"><img src="../assets/img/qdash.webp" width="1600" height="1000" alt="Queue dashboard with summary tiles, service filters and the live queue" fetchpriority="high" decoding="async"></button></div></div></div>
+  </section>
+
+  <section class="sec alt" id="overview">
+    <div class="wrap">
+      <span class="eyebrow rv">Design decisions</span>
+      <p class="statement hl"><span class="k">The challenge.</span> Staff work through a queue under time pressure and the people waiting are watching a screen, so every view had to be quick to read and quick to act on.</p>
+      <div class="steps c2"><div class="step rv"><span class="n">01</span><h3>Two ways in</h3><p>A token can be made for someone already in the system or for a guest, and both paths use the same short steps.</p></div><div class="step rv"><span class="n">02</span><h3>Colour that follows the service</h3><p>Each service keeps its own colour from token creation to the live queue, so staff can tell queues apart quickly.</p></div><div class="step rv"><span class="n">03</span><h3>Readable from across the room</h3><p>The public display gives the current token and its counter a huge, high-contrast block, with the next four underneath.</p></div><div class="step rv"><span class="n">04</span><h3>Context beside the token</h3><p>Small tags such as Birthday, Fever and Special sit next to a token, so staff see the context before they call.</p></div></div>
+    </div>
+  </section>
+  <section class="sec" id="flow">
+    <div class="wrap rv">
+      <span class="eyebrow">User flow</span>
+      <h2 class="h2">Getting someone through the queue</h2>
+      <div class="um"><span><b>User</b>front-desk staff</span><span><b>Goal</b>create a token quickly and serve people in order</span></div>
+    </div>
+      <div class="lane">
+        <div class="srail" id="r1"><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Pick a service" aria-label="Enlarge: Pick a service"><img src="../assets/img/qserv.webp" width="1600" height="1000" alt="Pick a service" loading="lazy" decoding="async"></button></div><figcaption><span class="n">1</span><span>Pick a service</span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Existing user or guest?" aria-label="Enlarge: Existing user or guest?"><img src="../assets/img/qtype.webp" width="1600" height="1000" alt="Existing user or guest?" loading="lazy" decoding="async"></button></div><figcaption><span class="n">2</span><span>Existing user or guest?</span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Find the person" aria-label="Enlarge: Find the person"><img src="../assets/img/qpick.webp" width="1600" height="1000" alt="Find the person" loading="lazy" decoding="async"></button></div><figcaption><span class="n">3</span><span>Find the person</span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Or add a guest" aria-label="Enlarge: Or add a guest"><img src="../assets/img/qguest.webp" width="1600" height="1000" alt="Or add a guest" loading="lazy" decoding="async"></button></div><figcaption><span class="n or">or</span><span>Or add a guest</span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Token created" aria-label="Enlarge: Token created"><img src="../assets/img/qdone.webp" width="1600" height="1000" alt="Token created" loading="lazy" decoding="async"></button></div><figcaption><span class="n">4</span><span>Token created</span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Call next" aria-label="Enlarge: Call next"><img src="../assets/img/qdash.webp" width="1600" height="1000" alt="Call next" loading="lazy" decoding="async"></button></div><figcaption><span class="n">5</span><span>Call next</span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Shown on the display" aria-label="Enlarge: Shown on the display"><img src="../assets/img/qpublic.webp" width="1600" height="877" alt="Shown on the display" loading="lazy" decoding="async"></button></div><figcaption><span class="n">6</span><span>Shown on the display</span></figcaption></figure></div>
+        <div class="wrap rail-ctrl"><div class="ctrls" data-rail="r1"><button type="button" data-dir="-1" aria-label="Previous step"><svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5"/></svg></button><button type="button" data-dir="1" aria-label="Next step"><svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg></button></div></div>
+      </div>
+  </section>
+  <section class="sec" id="screens">
+    <div class="wrap">
+      <div class="featw panel">
+        <div class="ftop rv">
+          <div><span class="eyebrow">Dashboard</span><h3 class="h3">The whole queue on one screen</h3></div>
+          <div class="ftxt"><p>Tiles count active queues, people waiting, tokens served today and the average wait. Service chips filter the list, and every row shows who is waiting, for which service, for how long and what is happening now.</p><ul class="ticks"><li>A chip for each service with its live count</li><li>Ongoing, waiting and counter status on each row</li><li>Call Next and End right where the work happens</li></ul></div>
+        </div>
+        <div class="rv"><div class="screen "><button class="zoom" type="button" data-cap="Queue dashboard with summary tiles, service filters and the live queue" aria-label="Enlarge: Queue dashboard with summary tiles, service filters and the live queue"><img src="../assets/img/qdash.webp" width="1600" height="1000" alt="Queue dashboard with summary tiles, service filters and the live queue" loading="lazy" decoding="async"></button></div></div>
+      </div>
+      <div class="featw gal">
+        <div class="ftop rv">
+          <div><span class="eyebrow">Create a token</span><h3 class="h3">Two ways to create a token</h3></div>
+          <div class="ftxt"><p>Staff pick a service and a user type first. For someone already in the system they find the person in a searchable list and confirm; for a guest they add a few details.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="srail rv" id="r2"><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Choose service. Every service has its own icon and colour." aria-label="Enlarge: Choose service. Every service has its own icon and colour."><img src="../assets/img/qserv.webp" width="1600" height="1000" alt="Choose service" loading="lazy" decoding="async"></button></div><figcaption><span><b>Choose service</b><span class="d">Every service has its own icon and colour.</span></span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Choose user type. Existing user or Guest decides what comes next." aria-label="Enlarge: Choose user type. Existing user or Guest decides what comes next."><img src="../assets/img/qtype.webp" width="1600" height="1000" alt="Choose user type" loading="lazy" decoding="async"></button></div><figcaption><span><b>Choose user type</b><span class="d">Existing user or Guest decides what comes next.</span></span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Select user. The token screen asks for a person, with the service and token number already shown." aria-label="Enlarge: Select user. The token screen asks for a person, with the service and token number already shown."><img src="../assets/img/qsel.webp" width="1600" height="1000" alt="Select user" loading="lazy" decoding="async"></button></div><figcaption><span><span class="chip">Existing user path</span><b>Select user</b><span class="d">The token screen asks for a person, with the service and token number already shown.</span></span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Pick a person. Student, Parent and Staff tabs, a search box and a table to choose from." aria-label="Enlarge: Pick a person. Student, Parent and Staff tabs, a search box and a table to choose from."><img src="../assets/img/qpick.webp" width="1600" height="1000" alt="Pick a person" loading="lazy" decoding="async"></button></div><figcaption><span><span class="chip">Existing user path</span><b>Pick a person</b><span class="d">Student, Parent and Staff tabs, a search box and a table to choose from.</span></span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Confirm details. The chosen person&#x27;s details appear on the token screen, with a button to clear and change them." aria-label="Enlarge: Confirm details. The chosen person&#x27;s details appear on the token screen, with a button to clear and change them."><img src="../assets/img/qconf.webp" width="1600" height="1000" alt="Confirm details" loading="lazy" decoding="async"></button></div><figcaption><span><span class="chip">Existing user path</span><b>Confirm details</b><span class="d">The chosen person&#x27;s details appear on the token screen, with a button to clear and change them.</span></span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Guest details. Just a name, an email and a contact number." aria-label="Enlarge: Guest details. Just a name, an email and a contact number."><img src="../assets/img/qguest.webp" width="1600" height="1000" alt="Guest details" loading="lazy" decoding="async"></button></div><figcaption><span><span class="chip">New guest path</span><b>Guest details</b><span class="d">Just a name, an email and a contact number.</span></span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Token created. A success screen with the token number, date and time, Print token and the upcoming queue with the waiting time." aria-label="Enlarge: Token created. A success screen with the token number, date and time, Print token and the upcoming queue with the waiting time."><img src="../assets/img/qdone.webp" width="1600" height="1000" alt="Token created" loading="lazy" decoding="async"></button></div><figcaption><span><b>Token created</b><span class="d">A success screen with the token number, date and time, Print token and the upcoming queue with the waiting time.</span></span></figcaption></figure></div>
+    <div class="wrap rail-ctrl"><div class="ctrls" data-rail="r2"><button type="button" data-dir="-1" aria-label="Previous screen"><svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5"/></svg></button><button type="button" data-dir="1" aria-label="Next screen"><svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg></button></div></div>
+    <div class="wrap" style="margin-top:clamp(86px,10.8vw,144px)">
+      <div class="featw panel">
+        <div class="ftop rv">
+          <div><span class="eyebrow">Person details</span><h3 class="h3">Context without leaving the queue</h3></div>
+          <div class="ftxt"><p>A details panel shows the person&#x27;s profile next to their parent and sibling information, so staff know who they are serving without searching elsewhere.</p><ul class="ticks"><li>Profile with ID, grade and contact</li><li>Parent and sibling cards with photos</li></ul></div>
+        </div>
+        <div class="rv"><div class="screen "><button class="zoom" type="button" data-cap="Details panel with a profile, parent info and sibling info" aria-label="Enlarge: Details panel with a profile, parent info and sibling info"><img src="../assets/img/qdetail.webp" width="1600" height="1000" alt="Details panel with a profile, parent info and sibling info" loading="lazy" decoding="async"></button></div></div>
+      </div>
+      <div class="featw panel">
+        <div class="ftop rv">
+          <div><span class="eyebrow">Public display</span><h3 class="h3">A screen the whole room can read</h3></div>
+          <div class="ftxt"><p>The token being served fills the screen with the counter to go to, and the next four tokens wait underneath, with the date and time in the corner.</p><ul class="ticks"><li>Large, high-contrast token number</li><li>Next in queue always visible</li></ul></div>
+        </div>
+        <div class="rv"><div class="screen "><button class="zoom" type="button" data-cap="Public display showing the current token and the next in queue" aria-label="Enlarge: Public display showing the current token and the next in queue"><img src="../assets/img/qpublic.webp" width="1600" height="877" alt="Public display showing the current token and the next in queue" loading="lazy" decoding="async"></button></div></div>
+      </div>
+      <div class="featw gal">
+        <div class="ftop rv">
+          <div><span class="eyebrow">Analytics</span><h3 class="h3">See how the day flows</h3></div>
+          <div class="ftxt"><p>Three views turn the day&#x27;s tokens into something staff can plan around.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="srail rv" id="r3"><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Customer flow trends. Customer flow and wait time through the day, with a date picker." aria-label="Enlarge: Customer flow trends. Customer flow and wait time through the day, with a date picker."><img src="../assets/img/qflow.webp" width="1600" height="1000" alt="Customer flow trends" loading="lazy" decoding="async"></button></div><figcaption><span><b>Customer flow trends</b><span class="d">Customer flow and wait time through the day, with a date picker.</span></span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Peak hours heatmap. Each hour of each weekday as a coloured tile, from low to peak, with unused days in grey." aria-label="Enlarge: Peak hours heatmap. Each hour of each weekday as a coloured tile, from low to peak, with unused days in grey."><img src="../assets/img/qheat.webp" width="1600" height="1000" alt="Peak hours heatmap" loading="lazy" decoding="async"></button></div><figcaption><span><b>Peak hours heatmap</b><span class="d">Each hour of each weekday as a coloured tile, from low to peak, with unused days in grey.</span></span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Service demand. Bars compare how many people each service has served." aria-label="Enlarge: Service demand. Bars compare how many people each service has served."><img src="../assets/img/qdemand.webp" width="1600" height="1000" alt="Service demand" loading="lazy" decoding="async"></button></div><figcaption><span><b>Service demand</b><span class="d">Bars compare how many people each service has served.</span></span></figcaption></figure></div>
+    <div class="wrap rail-ctrl"><div class="ctrls" data-rail="r3"><button type="button" data-dir="-1" aria-label="Previous screen"><svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5"/></svg></button><button type="button" data-dir="1" aria-label="Next screen"><svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg></button></div></div>
+    <div class="wrap" style="margin-top:clamp(86px,10.8vw,144px)">
+      <div class="featw gal">
+        <div class="ftop rv">
+          <div><span class="eyebrow">Set up</span><h3 class="h3">Services and counters, managed by admins</h3></div>
+          <div class="ftxt"><p>Admins add the services people queue for and the counters that serve them, and assign services to counters.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="srail rv" id="r4"><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Services. Services with colour, sequence prefix and series, logo and status." aria-label="Enlarge: Services. Services with colour, sequence prefix and series, logo and status."><img src="../assets/img/qsvc.webp" width="1600" height="1000" alt="Services" loading="lazy" decoding="async"></button></div><figcaption><span><b>Services</b><span class="d">Services with colour, sequence prefix and series, logo and status.</span></span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Counters. Each counter with its services, employee, location and status." aria-label="Enlarge: Counters. Each counter with its services, employee, location and status."><img src="../assets/img/qctr.webp" width="1600" height="1000" alt="Counters" loading="lazy" decoding="async"></button></div><figcaption><span><b>Counters</b><span class="d">Each counter with its services, employee, location and status.</span></span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Service details. Logo, title, priority, colour, sequence and status in one form." aria-label="Enlarge: Service details. Logo, title, priority, colour, sequence and status in one form."><img src="../assets/img/qsvcf.webp" width="1600" height="1000" alt="Service details" loading="lazy" decoding="async"></button></div><figcaption><span><b>Service details</b><span class="d">Logo, title, priority, colour, sequence and status in one form.</span></span></figcaption></figure><figure class="w"><div class="screen "><button class="zoom" type="button" data-cap="Counter details. Name, location and employee, with services assigned as tappable chips." aria-label="Enlarge: Counter details. Name, location and employee, with services assigned as tappable chips."><img src="../assets/img/qctrf.webp" width="1600" height="1000" alt="Counter details" loading="lazy" decoding="async"></button></div><figcaption><span><b>Counter details</b><span class="d">Name, location and employee, with services assigned as tappable chips.</span></span></figcaption></figure></div>
+    <div class="wrap rail-ctrl"><div class="ctrls" data-rail="r4"><button type="button" data-dir="-1" aria-label="Previous screen"><svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5"/></svg></button><button type="button" data-dir="1" aria-label="Next screen"><svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg></button></div></div>
+    
+  </section>
+  <section class="sec nextsec">
+    <div class="wide">
+      <div class="tile full nexttile ac-amber rv">
+        <span class="eyebrow">Next project</span>
+        <h3>Mind &amp; Intellect</h3>
+        <p class="tagline">Courses for a calmer, clearer mind.</p>
+        <a class="more stretch" href="mind-and-intellect.html">View case study</a>
+        <div class="art art-phones" data-par aria-hidden="true"><div class="phone "><div class="bz"><img src="../assets/img/nhome.webp" width="393" height="900" alt="" loading="lazy" decoding="async"></div></div><div class="phone lo"><div class="bz"><img src="../assets/img/ndetail.webp" width="393" height="900" alt="" loading="lazy" decoding="async"></div></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Copyright © 2026 Ratesh Pagi. Designed and built by me.</span>
+    <nav aria-label="Footer"><a href="mailto:rateshpagi181@gmail.com">Email</a><a href="https://www.linkedin.com/in/ratesh-pagi" target="_blank" rel="noopener">LinkedIn</a><a href="../index.html#work">Work</a></nav>
+  </div>
+</footer>
+<dialog class="lb" id="lb" aria-label="Enlarged screen">
+  <div class="lb-in"><img alt=""><p></p></div>
+  <button class="lb-x" type="button" aria-label="Close"><svg viewBox="0 0 14 14"><path d="M1 1l12 12M13 1L1 13"/></svg></button>
+</dialog>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
