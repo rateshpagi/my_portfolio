@@ -534,3 +534,5 @@ html:not(.js) .tl-fill{height:100%}
 .bt-build .editor{flex:none}
 .bt-build .editor .code{min-height:0;flex:none}
 .bt-build .pills.small{margin-top:20px}
+/* More projects: same width and gutters as the featured tiles */
+.sec.work .rail{gap:10.8px;grid-auto-columns:max(252px,calc((100% - 21.6px) / 3));padding-left:max(19.8px,calc((100% - 1080px) / 2));padding-right:max(19.8px,calc((100% - 1080px) / 2));scroll-padding-inline:max(19.8px,calc((100% - 1080px) / 2))}
